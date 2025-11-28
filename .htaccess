@@ -1,0 +1,13 @@
+# Personal Diary CMS - Apache Configuration
+
+# Set default index file
+DirectoryIndex index.php index.html
+
+# Security: Prevent access to sensitive files
+<FilesMatch "\.(sql|md|sh|log|ini|conf)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Enable PHP processing
+AddType application/x-httpd-php .php
